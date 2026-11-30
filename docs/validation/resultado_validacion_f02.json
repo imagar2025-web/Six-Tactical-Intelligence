@@ -1,0 +1,64 @@
+{
+  "primera": {
+    "descubiertos": 3,
+    "unicos": 2,
+    "duplicados": 1,
+    "procesados_antes": 0,
+    "nuevas_extracciones": 2,
+    "reintentos": 0,
+    "errores": [],
+    "conflictos": [],
+    "duracion_segundos": 0.19017588800000063
+  },
+  "segunda": {
+    "descubiertos": 3,
+    "unicos": 2,
+    "duplicados": 1,
+    "procesados_antes": 2,
+    "nuevas_extracciones": 0,
+    "reintentos": 0,
+    "errores": [],
+    "conflictos": [],
+    "duracion_segundos": 0.029471034000000174
+  },
+  "manifiesto": {
+    "version": 1,
+    "registros": {
+      "beef844ab81ea4b3e0de0301c99e7b0625a6c0fb4d65e929e6c9f9db47d3398e": {
+        "sha256_rec": "beef844ab81ea4b3e0de0301c99e7b0625a6c0fb4d65e929e6c9f9db47d3398e",
+        "ruta_rec": "copia.rec",
+        "ruta_json": "raw/beef844ab81ea4b3e0de0301c99e7b0625a6c0fb4d65e929e6c9f9db47d3398e.json",
+        "sha256_json": "d2a938556ef90916554dd6c80594a8c98a8a61075eb9e5e43d3d4fdd3b87774e",
+        "estado": "PROCESADO",
+        "fecha_utc": "2026-11-28T11:24:06.578713+00:00",
+        "commit_parser": "dec19fa786a4591b63cb44e12891a51461915557",
+        "sha256_parser": "af9419d7892884821d9e3f9a392924b9de055f0e122c625fbe5da9a6b48b25cd",
+        "error": null
+      },
+      "5f3d8ebc3221555cece77e381a35f32bcbe7f529b2738b293a5ccad481abd1a6": {
+        "sha256_rec": "5f3d8ebc3221555cece77e381a35f32bcbe7f529b2738b293a5ccad481abd1a6",
+        "ruta_rec": "r02.rec",
+        "ruta_json": "raw/5f3d8ebc3221555cece77e381a35f32bcbe7f529b2738b293a5ccad481abd1a6.json",
+        "sha256_json": "d099ae0c69cef47d7e8ebc596d3fc769233ab7415b7018a856d8b09c1f4a695e",
+        "estado": "PROCESADO",
+        "fecha_utc": "2026-11-28T11:24:06.615412+00:00",
+        "commit_parser": "dec19fa786a4591b63cb44e12891a51461915557",
+        "sha256_parser": "af9419d7892884821d9e3f9a392924b9de055f0e122c625fbe5da9a6b48b25cd",
+        "error": null
+      }
+    }
+  },
+  "r02": {
+    "roundNumber": 1,
+    "site": null,
+    "eventos": 0,
+    "ganadores": 0
+  },
+  "r02_incompleta_conservada": true,
+  "json_sin_cambios": true,
+  "rec_originales_intactos": true,
+  "sha256_json": {
+    "beef844ab81ea4b3e0de0301c99e7b0625a6c0fb4d65e929e6c9f9db47d3398e.json": "d2a938556ef90916554dd6c80594a8c98a8a61075eb9e5e43d3d4fdd3b87774e",
+    "5f3d8ebc3221555cece77e381a35f32bcbe7f529b2738b293a5ccad481abd1a6.json": "d099ae0c69cef47d7e8ebc596d3fc769233ab7415b7018a856d8b09c1f4a695e"
+  }
+}

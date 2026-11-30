@@ -1,0 +1,20 @@
+# Entorno local y secretos
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.databrickscfg
+*.rec
+*.exe
+*.dll
+*.log
+/poc/replays/
+/poc/tools/parser-source/
+/poc/tools/r6-dissect
+/data/raw/
+/data/manifiesto.json
+/data/sample/raw/
+/data/sample/manifiesto.json
