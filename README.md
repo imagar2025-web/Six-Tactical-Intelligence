@@ -61,7 +61,3 @@ El árbol `src/ingestion/` contiene el motor local; `src/silver.py`, transformac
 El dashboard muestra 9 partidas observadas, 52 rondas, 4 mapas, 6 nombres de equipo y 86 composiciones válidas. Las capturas corresponden al editor, sin acreditar publicación o compartición. Las rondas ausentes, resultados desconocidos, colisiones y muestras pequeñas limitan las conclusiones. Los nombres de equipos y jugadores no acreditan identidad global. Las capturas y documentos requieren una revisión de privacidad antes de convertir este repositorio en público.
 
 La documentación técnica se indexa en [docs/technical/README.md](docs/technical/README.md); la [bitácora PoC](docs/01_PoC_Investigacion_e_Incidencias.md) conserva incidencias y reglas históricas. La correspondencia académica se recoge en [DP750_COVERAGE.md](docs/DP750_COVERAGE.md), sujeta al contraste del enunciado.
-
-## Alcance de esta entrega
-
-Esta versión corresponde a Databricks. La adaptación a un clúster Spark independiente se desarrollará por separado; no está implementada ni validada en esta versión. Las pruebas y resultados históricos se conservan como evidencia, no como una nueva ejecución tras la reorganización del repositorio.
